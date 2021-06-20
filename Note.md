@@ -16,6 +16,19 @@ export interface User {
 
 ## Game Logic
 
+### Hub
+```TypeScript
+export interface Character {
+  charName: string;
+  globalRankingPoints: number; // global ranking implementation
+  class: string; // calculated from specialication
+  specialication: string[]; // gets info from selected abilities
+  abilities: ability[];
+  adventureRank: string;
+  gold: number;
+}
+```
+
 ### Combat
 ```TypeScript
 export interface Player {
